@@ -124006,35 +124006,6 @@
                 "rare": false
             },
             {
-                "id": 5884,
-                "classname": "vikings_basket2",
-                "revision": 0,
-                "category": "unknown",
-                "defaultdir": 0,
-                "xdim": 1,
-                "ydim": 1,
-                "partcolors": {
-                    "color": []
-                },
-                "name": "Meat Bingue",
-                "description": "",
-                "adUrl": "",
-                "offerId": -1,
-                "buyout": true,
-                "rentofferid": -1,
-                "rentbuyout": false,
-                "bc": false,
-                "excludeddynamic": false,
-                "customparams": "",
-                "specialtype": 0,
-                "canstandon": false,
-                "cansiton": false,
-                "canlayon": false,
-                "furniline": "",
-                "environment": "",
-                "rare": false
-            },
-            {
                 "id": 5885,
                 "classname": "vikings_table_g",
                 "revision": 0,
