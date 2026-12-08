@@ -289197,35 +289197,6 @@
                 "rare": false
             },
             {
-                "id": 900001,
-                "classname": "surv_fragua",
-                "revision": 1000000,
-                "category": "unknown",
-                "defaultdir": 0,
-                "xdim": 2,
-                "ydim": 2,
-                "partcolors": {
-                    "color": []
-                },
-                "name": "Fragua",
-                "description": "Horno de fragua de la herrería",
-                "adurl": "",
-                "offerid": -1,
-                "buyout": false,
-                "rentofferid": -1,
-                "rentbuyout": false,
-                "bc": false,
-                "excludeddynamic": false,
-                "customparams": "",
-                "specialtype": 1,
-                "canstandon": false,
-                "cansiton": false,
-                "canlayon": false,
-                "furniline": "surv",
-                "environment": "",
-                "rare": false
-            },
-            {
                 "id": 90000125,
                 "classname": "tile_move_4x4",
                 "revision": 1,
