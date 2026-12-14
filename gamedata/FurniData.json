@@ -296520,35 +296520,6 @@
                 "furniline": "",
                 "environment": "",
                 "rare": false
-            },
-            {
-                "id": 1810004139,
-                "classname": "cutiezor_bridge_1",
-                "revision": 0,
-                "category": "unknown",
-                "defaultdir": 0,
-                "xdim": 1,
-                "ydim": 1,
-                "partcolors": {
-                    "color": []
-                },
-                "name": "Puente de jardín",
-                "description": "Puente de madera con barandas verdes.",
-                "adurl": "",
-                "offerid": 1810004139,
-                "buyout": true,
-                "rentofferid": -1,
-                "rentbuyout": false,
-                "bc": false,
-                "excludeddynamic": false,
-                "customparams": "0",
-                "specialtype": 1,
-                "canstandon": false,
-                "cansiton": false,
-                "canlayon": false,
-                "furniline": "",
-                "environment": "",
-                "rare": false
             }
         ]
     },
