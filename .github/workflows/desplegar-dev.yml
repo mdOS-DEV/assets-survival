@@ -1,0 +1,33 @@
+# Instala en el hotel dev (https://dev.isoblade.com) lo que llega a la rama main.
+# Este repositorio es publico: el detalle no se muestra aqui, se ve en el panel del servidor.
+# La compilacion y la instalacion las hace el VPS; si algo falla, este trabajo sale en rojo y el hotel sigue como estaba.
+name: Desplegar dev
+
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+concurrency:
+  group: desplegar-dev
+  cancel-in-progress: false
+
+jobs:
+  desplegar:
+    name: Instalar en dev
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Avisar al VPS y esperar el resultado
+        env:
+          CLAVE: ${{ secrets.HOTEL_DEV_KEY }}
+          SERVIDOR: ${{ secrets.HOTEL_HOST }}
+        run: |
+          install -m 700 -d ~/.ssh
+          (umask 077; printf '%s\n' "$CLAVE" > ~/.ssh/hotel)
+          echo 'vps-habbo ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMgpiTW7qe0Mmv4aO90P1j72RYl7mjZZv8ZNj6DIC9tG' > ~/.ssh/hotel_conocidos
+          ssh -T -i ~/.ssh/hotel -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20 -o ServerAliveInterval=20 \
+            -o HostKeyAlias=vps-habbo -o UserKnownHostsFile=~/.ssh/hotel_conocidos -o StrictHostKeyChecking=yes \
+            "hotel-deploy@$SERVIDOR" > /dev/null
+          echo "Dev actualizado"
